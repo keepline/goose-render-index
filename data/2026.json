@@ -1,7 +1,7 @@
 {
   "title": "抓大鹅渲染图统计清单",
   "year": 2026,
-  "generated_at": "2026-11-30T17:56:52+08:00",
+  "generated_at": "2026-11-30T18:27:57+08:00",
   "source": "D:\\Works\\KUNPO Projects\\2023\\鹅\\Rendering\\Output\\2026",
   "monthly_items": 100,
   "outside_items": 9,
@@ -439,12 +439,12 @@
       "folder": "11_Nov",
       "items": [
         {
-          "name": "蛋糕鹅",
-          "rendered_at": "2026-11-30T17:56:02+08:00"
+          "name": "抽奖鹅",
+          "rendered_at": "2026-11-30T18:27:20+08:00"
         },
         {
-          "name": "抽奖鹅",
-          "rendered_at": "2026-11-30T17:50:18+08:00"
+          "name": "蛋糕鹅",
+          "rendered_at": "2026-11-30T17:56:02+08:00"
         },
         {
           "name": "小帽鹅",

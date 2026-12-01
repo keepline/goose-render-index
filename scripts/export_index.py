@@ -6,6 +6,10 @@ Folder rules (must match SPEC / Obsidian sync):
   visible child folder** counts as one monthly item.
 - Other top-level folders (e.g. 毛绒玩具, 元气森林): their direct child folders
   are outside_items (not in monthly_items).
+- Skip inventory folders: names starting with ``_tmp`` (``_tmp``,
+  ``_tmp_default``, ``_tmp_...``) are scratch / default-render leftovers;
+  and source-only folder ``优化鹅加皇冠_渲染`` (holds ``*1_渲染.blend``,
+  not official PNGs). These must not appear as month or outside items.
 - Files (README, scripts, etc.) are ignored.
 - Pack lists (当月焦点 and month/outside item lists) are sorted by latest
   official PNG mtime in that pack folder, newest first. Temporary files
@@ -24,6 +28,26 @@ from pathlib import Path
 MONTH_PREFIX_RE = re.compile(r"^(0[1-9]|1[0-2])_")
 TZ_SHANGHAI = timezone(timedelta(hours=8))
 
+# Source-only directories that must not be counted as render packs.
+SKIP_PACK_FOLDER_NAMES = frozenset({"优化鹅加皇冠_渲染"})
+
+
+def is_skipped_inventory_folder(name: str) -> bool:
+    """Exclude scratch output and source-blend folders from inventory lists.
+
+    - Names starting with ``_tmp`` (``_tmp``, ``_tmp_default``, ``_tmp_...``)
+      are compositor/default-render leftovers, not packs.
+    - ``优化鹅加皇冠_渲染`` holds source ``*1_渲染.blend`` files only.
+    """
+    if name.startswith("."):
+        return True
+    if name.startswith("_tmp"):
+        return True
+    if name in SKIP_PACK_FOLDER_NAMES:
+        return True
+    return False
+
+
 
 def visible_dirs(path: Path) -> list[Path]:
     if not path.is_dir():
@@ -31,7 +55,7 @@ def visible_dirs(path: Path) -> list[Path]:
     out = []
     for child in path.iterdir():
         name = child.name
-        if name.startswith("."):
+        if is_skipped_inventory_folder(name):
             continue
         if child.is_dir():
             out.append(child)

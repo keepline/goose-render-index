@@ -1,9 +1,9 @@
 {
   "title": "抓大鹅渲染图统计清单",
   "year": 2026,
-  "generated_at": "2026-12-14T17:07:49+08:00",
+  "generated_at": "2026-12-17T15:57:45+08:00",
   "source": "D:\\Works\\KUNPO Projects\\2023\\鹅\\Rendering\\Output\\2026",
-  "monthly_items": 109,
+  "monthly_items": 116,
   "outside_items": 9,
   "months_with_content": 12,
   "current_month": 12,
@@ -518,6 +518,34 @@
       "folder": "12_Dec",
       "items": [
         {
+          "name": "熊猫發鹅",
+          "rendered_at": "2026-12-17T15:55:21+08:00"
+        },
+        {
+          "name": "田园少女鹅",
+          "rendered_at": "2026-12-17T15:42:13+08:00"
+        },
+        {
+          "name": "吃货鹅",
+          "rendered_at": "2026-12-17T15:29:50+08:00"
+        },
+        {
+          "name": "蛋糕气球鹅",
+          "rendered_at": "2026-12-17T15:15:26+08:00"
+        },
+        {
+          "name": "飞机鹅",
+          "rendered_at": "2026-12-17T15:04:19+08:00"
+        },
+        {
+          "name": "鎏金聚财鹅",
+          "rendered_at": "2026-12-17T14:51:37+08:00"
+        },
+        {
+          "name": "饮料鹅",
+          "rendered_at": "2026-12-17T14:37:28+08:00"
+        },
+        {
           "name": "蒸蒸日上鹅",
           "rendered_at": "2026-12-14T17:03:30+08:00"
         },
@@ -526,7 +554,7 @@
           "rendered_at": "2026-12-14T16:52:44+08:00"
         }
       ],
-      "count": 2
+      "count": 9
     }
   ],
   "outside": [
